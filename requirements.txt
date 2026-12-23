@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+streamlit
+sqlalchemy
+pydantic
+scikit-learn
+openai
+python-dotenv
+requests
+Pillow
